@@ -1,0 +1,15 @@
+,dtype,missing,unique
+year,float64,0,51
+quarter,float64,0,4
+realgdp,float64,0,203
+realcons,float64,0,202
+realinv,float64,0,203
+realgovt,float64,0,203
+realdpi,float64,0,203
+cpi,float64,0,203
+m1,float64,0,200
+tbilrate,float64,0,183
+unemp,float64,0,56
+pop,float64,0,203
+infl,float64,0,179
+realint,float64,0,177
